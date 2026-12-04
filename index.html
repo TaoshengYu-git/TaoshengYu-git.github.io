@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>余焘晟 · 个人主页</title>
+  <meta name="description" content="余焘晟的个人主页：华中科技大学计算机科学与技术学院学生，喜欢羽毛球和篮球，也喜欢旅行。">
+  <link rel="icon" type="image/png" href="image/favicon.png">
+  <link rel="stylesheet" href="web/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主内容</a>
+
+  <!-- ============ 顶部导航（每个页面都有，方便互相跳转） ============ -->
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__mark" aria-hidden="true"></span>
+        余焘晟
+        <small>山海之间</small>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false"
+              aria-controls="siteNav" aria-label="打开导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="siteNav" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="web/destinations.html">目的地</a>
+        <a href="web/notes.html">手记</a>
+        <a href="web/gallery.html">相册</a>
+        <a href="web/about.html">关于</a>
+        <a href="web/contact.html">留言</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ 首屏：个人信息 ============ -->
+    <section class="hero">
+      <div class="hero__inner">
+        <span class="kicker">个人主页 · Personal Page</span>
+        <h1>余焘晟</h1>
+        <p class="hero__sub">
+          华中科技大学计算机科学与技术学院学生。白天写代码，傍晚去球场，
+          假期去看山和海——这个网站是我这两半生活的记录。
+        </p>
+        <div class="hero__meta">
+          <span>羽毛球</span>
+          <span>篮球</span>
+          <span>旅行手记</span>
+          <span>武汉</span>
+        </div>
+        <div class="hero__actions">
+          <a class="btn btn--light" href="web/destinations.html">进入旅行手记 →</a>
+          <a class="btn btn--ghost" href="web/contact.html">给我留言</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 个人信息 ============ -->
+    <section class="section">
+      <div class="wrap">
+        <div class="profile">
+          <div class="profile__main reveal">
+            <span class="kicker">个人信息</span>
+            <h2>你好，我是余焘晟</h2>
+            <p class="lead">
+              我在华中科技大学计算机科学与技术学院读书。喜欢把复杂的东西拆成一小块一小块，
+              写代码是这样，打球也是这样：先看清局面，再找一个最简单的解法。
+            </p>
+            <p class="lead">
+              课业之外，我大部分时间在羽毛球馆和篮球场。周末偶尔背个包出门，
+              回来把看到的写成几百字。所以这个站一半是球场，一半是山海。
+            </p>
+            <div class="tags mt-24">
+              <span class="tag">C / C++</span>
+              <span class="tag">Python</span>
+              <span class="tag">数据结构</span>
+              <span class="tag">HTML / CSS</span>
+              <span class="tag">羽毛球</span>
+              <span class="tag">篮球</span>
+            </div>
+          </div>
+
+          <aside class="profile__card reveal">
+            <h3 class="profile__title">基本资料</h3>
+            <ul class="meta-list">
+              <li><span>姓名</span><span>余焘晟</span></li>
+              <li><span>学校</span><span>华中科技大学</span></li>
+              <li><span>学院</span><span>计算机科学与技术学院</span></li>
+              <li><span>兴趣</span><span>羽毛球、篮球</span></li>
+              <li><span>所在地</span><span>湖北 · 武汉</span></li>
+              <li><span>邮箱</span><span><a href="mailto:439543337@qq.com">439543337@qq.com</a></span></li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 交互示例：与课堂演示的 #hello / #message 一致 ============ -->
+    <section class="section section--tight">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">交互示例</span>
+          <h2>点一下，看看 DOM 发生了什么</h2>
+          <p class="lead">点击按钮会做三件事：改文字、加一个 title 属性、切换 highlight 类。</p>
+        </div>
+
+        <div class="demo-box reveal">
+          <button id="hello" class="btn" type="button">打个招呼</button>
+          <p id="message" class="demo-box__msg" aria-live="polite">等待点击</p>
+          <p class="demo-box__hint">
+            第一次点击：展开自我介绍并高亮；再点一次：收起，回到「等待点击」。
+          </p>
+
+          <pre class="code"><code>button.addEventListener("click", () =&gt; {
+  const open = message.classList.toggle("highlight");
+  message.textContent = open ? INTRO : "等待点击";
+  message.setAttribute("title", open ? "已更新" : "未点击");
+});</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 兴趣爱好 ============ -->
+    <section class="section section--tight">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">兴趣爱好</span>
+          <h2>球场是我最常待的地方</h2>
+          <p class="lead">两项运动，两种节奏：羽毛球讲究快和准，篮球讲究配合和耐心。</p>
+        </div>
+
+        <div class="cards cards--duo">
+          <article class="card reveal">
+            <div class="card__media">
+              <img src="image/hobby-badminton.jpg" alt="羽毛球插画：一只白色的羽毛球停在深青色的场地上">
+            </div>
+            <div class="card__body">
+              <div class="tags"><span class="tag">每周两场</span><span class="tag">双打</span></div>
+              <h3>羽毛球</h3>
+              <p>
+                最喜欢双打。后场高远球吊到底线，网前搓一个贴网的球，
+                再突然一记平抽——跑起来的时候脑子是空的，只剩下球。
+              </p>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__media">
+              <img src="image/hobby-basketball.jpg" alt="篮球插画：一颗橙色的篮球放在暖色调的球场上">
+            </div>
+            <div class="card__body">
+              <div class="tags"><span class="tag">周末</span><span class="tag">半场三对三</span></div>
+              <h3>篮球</h3>
+              <p>
+                半场三对三最过瘾。一个挡拆、一次空切、一记不看人的传球，
+                比投进三分还让人高兴。打完球坐在场边吹风，是一周里最放松的时刻。
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 学习计划与近期记录 ============ -->
+    <section class="section section--tight">
+      <div class="wrap">
+        <div class="cards cards--duo">
+          <article class="card card--plain reveal">
+            <div class="card__body">
+              <span class="kicker">学习计划</span>
+              <h3>这学期想补上的三件事</h3>
+              <ul>
+                <li>把布局基础打牢：盒模型、Flex、Grid 和响应式断点。</li>
+                <li>每周至少三次运动，羽毛球和篮球各占一半。</li>
+                <li>读完《深入理解计算机系统》的前三章，并做完课后题。</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card card--plain reveal">
+            <div class="card__body">
+              <span class="kicker">近期记录</span>
+              <h3>最近在忙什么</h3>
+              <ul>
+                <li>11 月：用 HTML、CSS、JavaScript 手写了这个个人网站。</li>
+                <li>11 月：在练羽毛球的网前搓球，手感还是不太稳。</li>
+                <li>10 月：开始用浏览器开发者工具分析别人的页面结构。</li>
+                <li>每周固定：两场羽毛球、一场篮球。</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 旅途片段 ============ -->
+    <section class="section section--tight">
+      <div class="wrap">
+        <div class="section-head section-head--split reveal">
+          <div>
+            <span class="kicker">旅途片段</span>
+            <h2>从球场到山海</h2>
+          </div>
+          <a class="link-arrow" href="web/gallery.html">进入相册 →</a>
+        </div>
+
+        <div class="gallery gallery--strip gallery--three">
+          <a class="shot reveal" href="web/gallery.html">
+            <img src="image/gallery-01.jpg" alt="海面日出，阳光在水上铺出一条光路">
+          </a>
+          <a class="shot reveal" href="web/gallery.html">
+            <img src="image/gallery-03.jpg" alt="沙丘的曲线，被暮色染成暖调">
+          </a>
+          <a class="shot reveal" href="web/gallery.html">
+            <img src="image/gallery-04.jpg" alt="安静的湖面，把远山收进倒影里">
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 站内导览 ============ -->
+    <section class="section section--tight">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">站内导览</span>
+          <h2>这个站里有什么</h2>
+        </div>
+
+        <ul class="rows">
+          <li class="reveal">
+            <a href="web/destinations.html">
+              <span class="num">01</span>
+              <span class="rows__title">目的地</span>
+              <span class="rows__meta">四座城市，四种光线</span>
+              <span class="rows__arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li class="reveal">
+            <a href="web/notes.html">
+              <span class="num">02</span>
+              <span class="rows__title">手记</span>
+              <span class="rows__meta">写下来的才算数</span>
+              <span class="rows__arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li class="reveal">
+            <a href="web/gallery.html">
+              <span class="num">03</span>
+              <span class="rows__title">相册</span>
+              <span class="rows__meta">六幅插画，全部由代码生成</span>
+              <span class="rows__arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li class="reveal">
+            <a href="web/about.html">
+              <span class="num">04</span>
+              <span class="rows__title">关于</span>
+              <span class="rows__meta">这个站是怎么来的</span>
+              <span class="rows__arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li class="reveal">
+            <a href="web/contact.html">
+              <span class="num">05</span>
+              <span class="rows__title">留言</span>
+              <span class="rows__meta">推荐一座城市，或者聊聊球</span>
+              <span class="rows__arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ 行动引导 ============ -->
+    <section class="cta">
+      <div class="wrap cta__inner">
+        <div>
+          <h2>想聊聊球，还是聊聊旅行？</h2>
+          <p>推荐一座城市，或者约一场球，都欢迎。</p>
+        </div>
+        <a class="btn btn--light" href="web/contact.html">去留言板 →</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ 页脚 ============ -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__grid">
+        <div>
+          <a class="brand" href="index.html">
+            <span class="brand__mark" aria-hidden="true"></span>余焘晟
+          </a>
+          <p>华中科技大学计算机科学与技术学院学生 · 旅行手记与生活记录。</p>
+        </div>
+        <div>
+          <h4>浏览</h4>
+          <ul>
+            <li><a href="web/destinations.html">目的地</a></li>
+            <li><a href="web/notes.html">手记</a></li>
+            <li><a href="web/gallery.html">相册</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>关于</h4>
+          <ul>
+            <li><a href="web/about.html">关于这个站</a></li>
+            <li><a href="web/contact.html">留言联系</a></li>
+            <li><a href="index.html">回到首页</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span id="year">2026</span> 余焘晟 · 网页设计课程作业</span>
+        <span>站内插画由 Python 代码绘制，未使用网络素材</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="web/main.js"></script>
+</body>
+</html>

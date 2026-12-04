@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>关于 · 余焘晟</title>
+  <meta name="description" content="关于余焘晟：华中科技大学计算机科学与技术学院学生，喜欢羽毛球和篮球，以及这个个人网站是怎么做出来的。">
+  <link rel="icon" type="image/png" href="../image/favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主内容</a>
+
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a class="brand" href="../index.html">
+        <span class="brand__mark" aria-hidden="true"></span>
+        余焘晟
+        <small>山海之间</small>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false"
+              aria-controls="siteNav" aria-label="打开导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="siteNav" aria-label="主导航">
+        <a href="../index.html">首页</a>
+        <a href="destinations.html">目的地</a>
+        <a href="notes.html">手记</a>
+        <a href="gallery.html">相册</a>
+        <a href="about.html">关于</a>
+        <a href="contact.html">留言</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="banner banner--about">
+      <div class="banner__inner">
+        <span class="kicker">关于</span>
+        <h1>关于余焘晟</h1>
+        <p>华中科技大学计算机科学与技术学院学生 · 羽毛球与篮球爱好者 · 旅行手记的记录者</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <nav class="anchor-nav" aria-label="本页目录">
+          <a href="#intro">自我介绍</a>
+          <a href="#process">制作过程</a>
+          <a href="#quote">写在最后</a>
+        </nav>
+
+        <article class="split reveal" id="intro">
+          <div class="split__media">
+            <img src="../image/gallery-04.jpg" alt="安静的湖面，倒映着远山的轮廓">
+          </div>
+          <div class="split__body">
+            <span class="kicker">自我介绍</span>
+            <h2>写代码，也打球</h2>
+            <p class="lead">
+              我是余焘晟，在华中科技大学计算机科学与技术学院读书。
+              我喜欢把复杂的问题拆成一小块一小块：先看清局面，再找一个最简单的解法。
+              写代码是这样，打球也是这样。
+            </p>
+            <p class="lead">
+              课业之外，我大部分时间在羽毛球馆和篮球场。周末偶尔背个包出门，
+              回来把看到的写成几百字。所以这个站一半是球场，一半是山海。
+            </p>
+            <div class="tags mt-24">
+              <span class="tag">C / C++</span>
+              <span class="tag">Python</span>
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">羽毛球</span>
+              <span class="tag">篮球</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <hr class="rule">
+
+    <section class="section" id="process">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">制作过程</span>
+          <h2>这个站是怎么做出来的</h2>
+          <p class="lead">从一张白纸到六个页面，大致是这五步。</p>
+        </div>
+
+        <ul class="timeline reveal">
+          <li>
+            <time>第一步 · 定主题</time>
+            <h3>先想清楚要放什么</h3>
+            <p>把个人介绍和旅行记录放在一起：主页讲人，分页讲走过的地方。结构定了，剩下的都是执行。</p>
+          </li>
+          <li>
+            <time>第二步 · 画配图</time>
+            <h3>用代码生成 22 张插画</h3>
+            <p>没有用网上的图片。用 Python 加 Pillow 写脚本：渐变天空、正弦曲线山脊、镜像水面、球缝曲线，统一加颗粒与暗角。</p>
+          </li>
+          <li>
+            <time>第三步 · 搭结构</time>
+            <h3>MyWeb / image / web 三层</h3>
+            <p>主页放在根目录，分页统一进 web/，图片统一进 image/。所有链接都用相对路径，双击就能打开。</p>
+          </li>
+          <li>
+            <time>第四步 · 写样式</time>
+            <h3>一个 style.css 管全站</h3>
+            <p>配色和字体收在 CSS 变量里，改一处全站生效；字号用 clamp() 做流式，栅格用 Grid 自适应。</p>
+          </li>
+          <li>
+            <time>第五步 · 加交互</time>
+            <h3>让它不只是静态页面</h3>
+            <p>滚动入场、相册灯箱、留言表单的前端校验、手机端的汉堡菜单，都是原生 JavaScript，没有引框架。</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--tight" id="quote">
+      <div class="wrap">
+        <blockquote class="quote reveal">
+          <p>记录不是为了证明去过，而是为了在很久以后，还能回到那一天。</p>
+          <cite>余焘晟 · 2026</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="wrap cta__inner">
+        <div>
+          <h2>想聊聊球，还是聊聊旅行？</h2>
+          <p>推荐一座城市，或者约一场球，都欢迎。</p>
+        </div>
+        <a class="btn btn--light" href="contact.html">去留言板 →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__grid">
+        <div>
+          <a class="brand" href="../index.html">
+            <span class="brand__mark" aria-hidden="true"></span>余焘晟
+          </a>
+          <p>华中科技大学计算机科学与技术学院学生 · 旅行手记与生活记录。</p>
+        </div>
+        <div>
+          <h4>浏览</h4>
+          <ul>
+            <li><a href="destinations.html">目的地</a></li>
+            <li><a href="notes.html">手记</a></li>
+            <li><a href="gallery.html">相册</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>关于</h4>
+          <ul>
+            <li><a href="about.html">关于这个站</a></li>
+            <li><a href="contact.html">留言联系</a></li>
+            <li><a href="../index.html">回到首页</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span id="year">2026</span> 余焘晟 · 网页设计课程作业</span>
+        <span>站内插画由 Python 代码绘制，未使用网络素材</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>相册 · 余焘晟</title>
+  <meta name="description" content="余焘晟的相册：六幅程序生成的插画——日出、星空、沙丘、静湖、雾林、城市夜色。">
+  <link rel="icon" type="image/png" href="../image/favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主内容</a>
+
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a class="brand" href="../index.html">
+        <span class="brand__mark" aria-hidden="true"></span>
+        余焘晟
+        <small>山海之间</small>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false"
+              aria-controls="siteNav" aria-label="打开导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="siteNav" aria-label="主导航">
+        <a href="../index.html">首页</a>
+        <a href="destinations.html">目的地</a>
+        <a href="notes.html">手记</a>
+        <a href="gallery.html">相册</a>
+        <a href="about.html">关于</a>
+        <a href="contact.html">留言</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="banner banner--gallery">
+      <div class="banner__inner">
+        <span class="kicker">相册</span>
+        <h1>一些被光线留住的下午</h1>
+        <p>点击任意一张可以放大查看。所有画面都是代码绘制的插画，不是照片。</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <!-- 视图切换：演示 JavaScript 修改类名与文本，并播报给读屏软件 -->
+        <div class="gallery-tools">
+          <button class="btn" id="viewToggle" type="button" aria-pressed="false">切换为四列</button>
+          <span class="gallery-tools__status" id="viewStatus" role="status" aria-live="polite">当前：三列</span>
+        </div>
+
+        <div class="gallery">
+          <button class="shot reveal" type="button">
+            <img src="../image/gallery-01.jpg" alt="日出 · 海面：天光把海面铺成一条路">
+            <span class="shot__cap">01 · 日出 · 海面</span>
+          </button>
+
+          <button class="shot reveal" type="button">
+            <img src="../image/gallery-02.jpg" alt="星空 · 山脊：银河从山脊后面流过去">
+            <span class="shot__cap">02 · 星空 · 山脊</span>
+          </button>
+
+          <button class="shot reveal" type="button">
+            <img src="../image/gallery-03.jpg" alt="沙丘：风把沙吹成柔软的曲线">
+            <span class="shot__cap">03 · 沙丘 · 曲线</span>
+          </button>
+
+          <button class="shot reveal" type="button">
+            <img src="../image/gallery-04.jpg" alt="静湖：湖面把远山收进水里">
+            <span class="shot__cap">04 · 静湖 · 倒影</span>
+          </button>
+
+          <button class="shot reveal" type="button">
+            <img src="../image/gallery-05.jpg" alt="雾林：树在雾里站成一排剪影">
+            <span class="shot__cap">05 · 雾林 · 剪影</span>
+          </button>
+
+          <button class="shot reveal" type="button">
+            <img src="../image/gallery-06.jpg" alt="城市夜：楼的灯是城市的心跳">
+            <span class="shot__cap">06 · 城市 · 夜色</span>
+          </button>
+        </div>
+
+        <div class="section-head section-head--tail reveal">
+          <span class="kicker">关于这些画</span>
+          <h2>没有一张照片，全是算出来的</h2>
+          <p class="lead">
+            这些画面由 Python 脚本绘制：先铺渐变的天空，再用叠加的正弦曲线生成山脊，
+            接着画水面、倒影、星点和灯光，最后统一加上颗粒与暗角。
+            六张图共用同一套配色逻辑，所以放在一起看是「一套」的。
+          </p>
+          <p class="lead">
+            这样做的好处是：没有版权问题，也不用担心网上的图片打不开。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="wrap row-between">
+        <a class="link-arrow" href="../index.html">← 返回首页</a>
+        <a class="link-arrow" href="about.html">关于这个站 →</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- 灯箱：默认隐藏，点开图片时由 main.js 显示 -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true"
+       aria-label="图片预览" aria-hidden="true">
+    <button class="lightbox__close" type="button" aria-label="关闭预览">×</button>
+    <figure>
+      <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="">
+      <figcaption></figcaption>
+    </figure>
+  </div>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__grid">
+        <div>
+          <a class="brand" href="../index.html">
+            <span class="brand__mark" aria-hidden="true"></span>余焘晟
+          </a>
+          <p>华中科技大学计算机科学与技术学院学生 · 旅行手记与生活记录。</p>
+        </div>
+        <div>
+          <h4>浏览</h4>
+          <ul>
+            <li><a href="destinations.html">目的地</a></li>
+            <li><a href="notes.html">手记</a></li>
+            <li><a href="gallery.html">相册</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>关于</h4>
+          <ul>
+            <li><a href="about.html">关于这个站</a></li>
+            <li><a href="contact.html">留言联系</a></li>
+            <li><a href="../index.html">回到首页</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span id="year">2026</span> 余焘晟 · 网页设计课程作业</span>
+        <span>站内插画由 Python 代码绘制，未使用网络素材</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>留言 · 余焘晟</title>
+  <meta name="description" content="给余焘晟留言：推荐一座城市，约一场球，或者说说你最喜欢的那个清晨。">
+  <link rel="icon" type="image/png" href="../image/favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主内容</a>
+
+  <header class="topbar">
+    <div class="topbar__inner">
+      <a class="brand" href="../index.html">
+        <span class="brand__mark" aria-hidden="true"></span>
+        余焘晟
+        <small>山海之间</small>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false"
+              aria-controls="siteNav" aria-label="打开导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="siteNav" aria-label="主导航">
+        <a href="../index.html">首页</a>
+        <a href="destinations.html">目的地</a>
+        <a href="notes.html">手记</a>
+        <a href="gallery.html">相册</a>
+        <a href="about.html">关于</a>
+        <a href="contact.html">留言</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="banner banner--contact">
+      <div class="banner__inner">
+        <span class="kicker">留言</span>
+        <h1>说说你想去的地方</h1>
+        <p>一句推荐、一段回忆都很好。我会认真读完。</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="form-grid">
+
+          <!-- 左：留言表单 -->
+          <div class="reveal">
+            <span class="kicker">写留言</span>
+            <h2 class="mb-22">留一句话给未来的自己</h2>
+
+            <form id="contactForm" novalidate>
+              <div class="field">
+                <label for="name">你的称呼</label>
+                <input id="name" name="name" type="text" placeholder="怎么称呼你" required>
+                <p class="field__error">请填写称呼，方便我知道在跟谁说话。</p>
+              </div>
+
+              <div class="field">
+                <label for="email">邮箱</label>
+                <input id="email" name="email" type="email" placeholder="you@example.com" required>
+                <p class="field__hint">只用于回复，不会公开。</p>
+                <p class="field__error">请填写一个格式正确的邮箱地址。</p>
+              </div>
+
+              <div class="field">
+                <label for="subject">想聊的话题</label>
+                <select id="subject" name="subject">
+                  <option value="city">推荐一座城市</option>
+                  <option value="sunrise">日出与清晨</option>
+                  <option value="site">对网站的建议</option>
+                  <option value="other">随便聊聊</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="message">留言内容</label>
+                <textarea id="message" name="message" placeholder="至少写十个字吧。" required></textarea>
+                <p class="field__error">留言至少需要 10 个字。</p>
+              </div>
+
+              <button class="btn" type="submit">提交留言 →</button>
+
+              <div class="form-success" id="formSuccess" role="status"></div>
+              <p class="form-note">
+                这是课程作业页面，表单不会真的发送数据，只做前端校验演示。
+              </p>
+            </form>
+          </div>
+
+          <!-- 右：联系方式 -->
+          <aside class="reveal">
+            <span class="kicker">联系方式</span>
+            <h2 class="mb-18 h-sm">也可以直接写信</h2>
+
+            <ul class="info-list">
+              <li><span>收件人</span><span>余焘晟</span></li>
+              <li><span>班级</span><span>计算机 2608 班</span></li>
+              <li><span>学号</span><span>U202615174</span></li>
+              <li><span>邮箱</span><span><a href="mailto:439543337@qq.com">439543337@qq.com</a></span></li>
+              <li><span>学校</span><span>华中科技大学</span></li>
+              <li><span>所在地</span><span>湖北 · 武汉</span></li>
+              <li><span>回复</span><span>通常 1 — 2 天内</span></li>
+            </ul>
+
+            <div class="tip mt-24">
+              可以聊什么：哪里看日出最好、哪个季节该去哪儿、
+              要不要约一场羽毛球或篮球，或者这个网站哪里还可以更好看。
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 折叠说明：只用 details / summary，不依赖 JavaScript -->
+    <section class="section section--tight">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="kicker">常见问题</span>
+          <h2>你可能想问的</h2>
+        </div>
+
+        <div class="faq reveal">
+          <details open>
+            <summary>这个网站是用什么做的？</summary>
+            <div class="faq__body">
+              纯手写的 HTML、CSS 和 JavaScript，没有用模板，也没有引框架。
+              样式集中在一个 style.css 里，脚本集中在 main.js 里，所有页面共用。
+            </div>
+          </details>
+          <details>
+            <summary>站内的图片是从哪里来的？</summary>
+            <div class="faq__body">
+              全部由 Python 脚本（Pillow + NumPy）程序生成，共 22 张：
+              渐变天空、正弦曲线山脊、镜像水面、球缝曲线，最后统一加颗粒与暗角。
+              没有使用任何网络素材，不涉及版权问题。
+            </div>
+          </details>
+          <details>
+            <summary>留言真的会发送出去吗？</summary>
+            <div class="faq__body">
+              不会。这是课程作业页面，表单只做前端校验演示：检查称呼、邮箱格式和字数，
+              提交后不会向任何服务器发送数据。
+            </div>
+          </details>
+          <details>
+            <summary>手机上也能正常看吗？</summary>
+            <div class="faq__body">
+              可以。页面用流式字号和 Grid 自适应列数，宽度小于 720px 时导航折叠成菜单按钮，
+              双列卡片变成单列，相册变成两列。
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="wrap row-between">
+        <a class="link-arrow" href="../index.html">← 返回首页</a>
+        <a class="link-arrow" href="gallery.html">去相册看看 →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__grid">
+        <div>
+          <a class="brand" href="../index.html">
+            <span class="brand__mark" aria-hidden="true"></span>余焘晟
+          </a>
+          <p>华中科技大学计算机科学与技术学院学生 · 旅行手记与生活记录。</p>
+        </div>
+        <div>
+          <h4>浏览</h4>
+          <ul>
+            <li><a href="destinations.html">目的地</a></li>
+            <li><a href="notes.html">手记</a></li>
+            <li><a href="gallery.html">相册</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>关于</h4>
+          <ul>
+            <li><a href="about.html">关于这个站</a></li>
+            <li><a href="contact.html">留言联系</a></li>
+            <li><a href="../index.html">回到首页</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span id="year">2026</span> 余焘晟 · 网页设计课程作业</span>
+        <span>站内插画由 Python 代码绘制，未使用网络素材</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
